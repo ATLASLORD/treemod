@@ -1,0 +1,31 @@
+{
+    "identifier": "com.pa.areslord.trees",
+    "display_name": "Tree Mod",
+    "description": "Adds trees units like flying submarines or decoy flare vehicles ",
+    "author": "ARES LORD",
+    "signature": "not yet implemented",
+    "forum": "https://drive.google.com/file/d/1tjw651BRz-66IH7vUklOVJy2UvXKK6k9/view?usp=sharing",
+    "download": "https://drive.google.com/file/d/1tjw651BRz-66IH7vUklOVJy2UvXKK6k9/view?usp=sharing",
+    "priority": 105,
+    "icon": "https://imgur.com/w44G1cZ.jpg",
+    "titansOnly": true,
+    "enabled": true,
+    "category": [
+        "balance",
+        "addon",
+        "unit",
+        "titans"
+    ],
+    "scenes": {
+        "shared_build": [
+            "coui://ui/mods/areslord.trees/shared_build.js"
+        ],
+        "icon_atlas": [
+            "coui://ui/mods/areslord.trees/icon_atlas.js"
+        ]
+    },
+    "context": "server",
+    "date": "2069-04-02",
+    "build": "114823",
+    "version": "1"
+}
